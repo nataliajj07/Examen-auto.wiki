@@ -4,9 +4,9 @@ Además de lo anterior, presenta un documento bien escrito (sin errores ortográ
 Elaborar una documentación de las etapas de diseño, desarrollo e implementación del proceso automatizado. Incluir también el diagrama de circuito eléctrico (i.e., conexión sensores, actuadores al PLC), definición de variables (nombre, atributo [entrada, salida, relay interno, tiempo, contador], tipo, descripción), diagrama de actividades o secuencia del proceso automatizado y programación Ladder debidamente documentados.
 
 ## Integrantes
-Andrés Julián Avella Cortés - 
-Natalia Jiménez Julio - 0000198007
-Nicolás Andrés Suárez Cocunubo - 0000204606
+1. Andrés Julián Avella Cortés - 
+2. Natalia Jiménez Julio - 0000198007
+3. Nicolás Andrés Suárez Cocunubo - 0000204606
 ## Planteamiento del problema
 La empresa Fruver S.A. cosecha naranjas para comercializarlas a nivel nacional. Para el año 2023, la empresa se propuso aumentar su producción y competir en el mercado internacional. Para esto, la Junta Directiva ha separado un rubro en el presupuesto, con el fin de empezar a automatizar su proceso de producción, de manera particular, su línea de empaquetamiento. La línea opera como sigue: unos operarios reciben contenedores con las cosechas. Seguido, los operarios colocan las mandarinas con calidad de exportación (sin manchas, grandes) sobre una primera banda transportadora. Otros operarios recogen las mandarinas de la primera banda y las empacan dentro de cajas, de a 50 mandarinas cada una. Las cajas (vacías) están dispuestas sobre una segunda banda transportadora, activada de forma manual por un operario a medida que se van llenando las cajas, para su posterior alistamiento y despacho. Las mandarinas que no son de exportación, pasan por un proceso similar para el consumo local. Con la automatización, se busca aumentar la producción con calidad de exportación a 100 cajas diarias.
 ## Requerimientos
