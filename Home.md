@@ -4,7 +4,7 @@ Además de lo anterior, presenta un documento bien escrito (sin errores ortográ
 Elaborar una documentación de las etapas de diseño, desarrollo e implementación del proceso automatizado. Incluir también el diagrama de circuito eléctrico (i.e., conexión sensores, actuadores al PLC), definición de variables (nombre, atributo [entrada, salida, relay interno, tiempo, contador], tipo, descripción), diagrama de actividades o secuencia del proceso automatizado y programación Ladder debidamente documentados.
 
 ## Integrantes
-1. Andrés Julián Avella Cortés - 
+1. Andrés Julián Avella Cortés - 0000202312
 2. Natalia Jiménez Julio - 0000198007
 3. Nicolás Andrés Suárez Cocunubo - 0000204606
 ## Planteamiento del problema
